@@ -1,0 +1,8 @@
+build/
+.DS_Store
+*.f32
+# headphone profiles belong to their makers
+*ParametricE[qQ]*.txt
+Resources/*.txt
+# personal notes, never published
+PRIVATE-NOTES.md
