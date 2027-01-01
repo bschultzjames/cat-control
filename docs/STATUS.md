@@ -15,7 +15,7 @@ Version 4.4 beta 2. Tested on one Scarlett 6i6 (1st generation) with an Apple si
 - EQ and plug-ins running together
 - Save to Scarlett
 - Changing sample rate or clock source
-- PFL, Listen, Mono and the output buttons
+- Compare, PFL, Listen, Mono and the output buttons
 - Opening at login after a restart
 
 ## Known problems
