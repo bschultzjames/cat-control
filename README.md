@@ -23,7 +23,7 @@ No driver or admin rights are needed. It works only with USB ID `1235:8012`.
 
 ## Meet Sherlock, the Amp Cat
 
-Amp Cat is based on my real cat, Sherlock. He got stuck in the back of my Vox guitar rig, and the idea came from there. He's awesome.
+Amp Cat is based on my real cat, Sherlock. He got stuck in the back of my Vox guitar rig, and the idea came from there. He's okay now, and he's awesome.
 
 <img src="docs/images/sherlock.jpg" width="600" alt="The real Sherlock, a fluffy gray and white cat, glaring out of the back of a cream Vox speaker cabinet">
 
