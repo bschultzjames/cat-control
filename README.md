@@ -21,6 +21,14 @@ A Mac app that controls the **1st-generation Focusrite Scarlett 6i6**, which Foc
 
 No driver or admin rights are needed. It works only with USB ID `1235:8012`.
 
+## Meet Sherlock, the Amp Cat
+
+Headphone mode has one switch, and Sherlock shows you which way it's set.
+
+| On | Off |
+| --- | --- |
+| <img src="Resources/amp-cat.png" width="400" alt="Headphone mode on: a gray and white cat wide awake in the back of an amp, with glowing tubes"> | <img src="Resources/amp-cat-asleep.png" width="400" alt="Headphone mode off: the same cat asleep, with the tubes dark"> |
+
 ## Install
 
 You need a 1st-generation Scarlett 6i6 and an Apple silicon Mac on macOS 14.4 or later.
